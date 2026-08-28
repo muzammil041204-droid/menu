@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React from 'react'
 import { Search, Compass, Utensils, Coffee, Sparkles } from 'lucide-react'
 
 export default function Header({ 
@@ -11,43 +11,43 @@ export default function Header({
   bevCount
 }) {
   return (
-    <header className="relative w-full pt-8 pb-4 px-4 sm:px-6 lg:px-8 border-b border-[#E5DFD7] bg-[#F6F4F0] bg-subtle-grain transition-colors">
+    <header className="relative w-full pt-8 pb-4 px-4 sm:px-6 lg:px-8 border-b border-[#D4A059]/20 bg-[#0E0D12]/90 backdrop-blur-md bg-subtle-grain transition-colors">
       {/* Brand Arch Badge directly inspired by PDF Cover */}
       <div className="max-w-4xl mx-auto flex flex-col items-center text-center">
         {/* Farm to Table Illustration Badge */}
         <div className="inline-flex flex-col items-center mb-3">
-          <div className="flex items-center gap-2 text-[#B88B4A] tracking-[0.25em] text-[11px] uppercase font-display font-semibold mb-1">
-            <span className="h-px w-6 bg-[#B88B4A]/50"></span>
+          <div className="flex items-center gap-2 text-[#D4A059] tracking-[0.3em] text-[11px] uppercase font-display font-semibold mb-1">
+            <span className="h-px w-8 bg-gradient-to-r from-transparent to-[#D4A059]"></span>
             <span>Farm To Table</span>
-            <span className="h-px w-6 bg-[#B88B4A]/50"></span>
+            <span className="h-px w-8 bg-gradient-to-l from-transparent to-[#D4A059]"></span>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-serif text-[#5C1D24] font-extrabold tracking-tight mb-1">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-serif text-[#F7F3EC] font-bold tracking-tight mb-1 drop-shadow-[0_2px_10px_rgba(212,160,89,0.15)]">
             CHERRIE BERRY
           </h1>
 
-          <div className="flex items-center gap-3 text-[#8E662F] tracking-[0.3em] text-[11px] uppercase font-medium">
+          <div className="flex items-center gap-3 text-[#A8783B] tracking-[0.3em] text-[11px] uppercase font-medium">
             <span>Coonoor</span>
-            <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#B88B4A]"></span>
+            <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#D4A059] shadow-[0_0_6px_#D4A059]"></span>
             <span>estd. 2022</span>
           </div>
         </div>
 
         {/* Action Controls & Search Trigger */}
-        <div className="w-full mt-5 flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-[#B88B4A]/20">
+        <div className="w-full mt-5 flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-[#D4A059]/20">
           {/* Section Filter Pills */}
-          <nav aria-label="Menu section switcher" className="flex items-center gap-1.5 bg-[#ECE6DE] p-1 rounded-full border border-[#DDD5CA]">
+          <nav aria-label="Menu section switcher" className="flex items-center gap-1.5 bg-[#14121A] p-1 rounded-full border border-[#272332]">
             <button
               onClick={() => setActiveSection('all')}
               className={`px-3.5 py-1.5 text-xs sm:text-sm font-medium rounded-full transition-all duration-200 flex items-center gap-1.5 ${
                 activeSection === 'all'
-                  ? 'bg-[#5C1D24] text-white shadow-xs font-semibold'
-                  : 'text-[#6C5D60] hover:text-[#281B1D] hover:bg-white/60'
+                  ? 'bg-gradient-to-r from-[#D4A059] to-[#C28C47] text-[#0B0B0E] font-semibold shadow-md shadow-[#D4A059]/25 scale-102'
+                  : 'text-[#9E9388] hover:text-[#F7F3EC] hover:bg-[#1D1A26]'
               }`}
             >
               <Sparkles className="w-3.5 h-3.5" />
               <span>Full Menu</span>
-              <span className={`text-[10px] px-1.5 py-0.2 rounded-full ${activeSection === 'all' ? 'bg-white/20 text-white' : 'bg-[#DDD5CA] text-[#4A3B3E]'}`}>
+              <span className={`text-[10px] px-1.5 py-0.2 rounded-full font-mono ${activeSection === 'all' ? 'bg-[#0B0B0E]/30 text-[#0B0B0E]' : 'bg-[#221E2C] text-[#9E9388]'}`}>
                 {totalItemsCount}
               </span>
             </button>
@@ -56,13 +56,13 @@ export default function Header({
               onClick={() => setActiveSection('food')}
               className={`px-3.5 py-1.5 text-xs sm:text-sm font-medium rounded-full transition-all duration-200 flex items-center gap-1.5 ${
                 activeSection === 'food'
-                  ? 'bg-[#5C1D24] text-white shadow-xs font-semibold'
-                  : 'text-[#6C5D60] hover:text-[#281B1D] hover:bg-white/60'
+                  ? 'bg-gradient-to-r from-[#D4A059] to-[#C28C47] text-[#0B0B0E] font-semibold shadow-md shadow-[#D4A059]/25 scale-102'
+                  : 'text-[#9E9388] hover:text-[#F7F3EC] hover:bg-[#1D1A26]'
               }`}
             >
               <Utensils className="w-3.5 h-3.5" />
               <span>Food</span>
-              <span className={`text-[10px] px-1.5 py-0.2 rounded-full ${activeSection === 'food' ? 'bg-white/20 text-white' : 'bg-[#DDD5CA] text-[#4A3B3E]'}`}>
+              <span className={`text-[10px] px-1.5 py-0.2 rounded-full font-mono ${activeSection === 'food' ? 'bg-[#0B0B0E]/30 text-[#0B0B0E]' : 'bg-[#221E2C] text-[#9E9388]'}`}>
                 {foodCount}
               </span>
             </button>
@@ -71,13 +71,13 @@ export default function Header({
               onClick={() => setActiveSection('beverages')}
               className={`px-3.5 py-1.5 text-xs sm:text-sm font-medium rounded-full transition-all duration-200 flex items-center gap-1.5 ${
                 activeSection === 'beverages'
-                  ? 'bg-[#5C1D24] text-white shadow-xs font-semibold'
-                  : 'text-[#6C5D60] hover:text-[#281B1D] hover:bg-white/60'
+                  ? 'bg-gradient-to-r from-[#D4A059] to-[#C28C47] text-[#0B0B0E] font-semibold shadow-md shadow-[#D4A059]/25 scale-102'
+                  : 'text-[#9E9388] hover:text-[#F7F3EC] hover:bg-[#1D1A26]'
               }`}
             >
               <Coffee className="w-3.5 h-3.5" />
               <span>Beverages</span>
-              <span className={`text-[10px] px-1.5 py-0.2 rounded-full ${activeSection === 'beverages' ? 'bg-white/20 text-white' : 'bg-[#DDD5CA] text-[#4A3B3E]'}`}>
+              <span className={`text-[10px] px-1.5 py-0.2 rounded-full font-mono ${activeSection === 'beverages' ? 'bg-[#0B0B0E]/30 text-[#0B0B0E]' : 'bg-[#221E2C] text-[#9E9388]'}`}>
                 {bevCount}
               </span>
             </button>
@@ -88,12 +88,12 @@ export default function Header({
             <button
               onClick={onOpenSearch}
               aria-label="Search menu items"
-              className="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 hover:bg-white text-[#4A3B3E] hover:text-[#281B1D] border border-[#DDD5CA] shadow-2xs text-xs sm:text-sm transition-all hover:border-[#5C1D24]"
+              className="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#16141C] hover:bg-[#1F1C28] text-[#DDD6CE] hover:text-[#F7F3EC] border border-[#2B2636] shadow-xs text-xs sm:text-sm transition-all hover:border-[#D4A059]/50"
             >
-              <Search className="w-3.5 h-3.5 text-[#5C1D24]" />
+              <Search className="w-3.5 h-3.5 text-[#D4A059]" />
               <span className="hidden sm:inline">Search items...</span>
               <span className="sm:hidden">Search</span>
-              <kbd className="hidden md:inline-block px-1.5 py-0.5 text-[10px] font-mono bg-[#F6F4F0] text-[#5C1D24] rounded border border-[#DDD5CA]">
+              <kbd className="hidden md:inline-block px-1.5 py-0.5 text-[10px] font-mono bg-[#0B0B0E] text-[#D4A059] rounded border border-[#2D2838]">
                 /
               </kbd>
             </button>
@@ -101,9 +101,9 @@ export default function Header({
             <button
               onClick={onOpenDrawer}
               aria-label="Open categories directory"
-              className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#5C1D24]/10 hover:bg-[#5C1D24]/20 text-[#5C1D24] border border-[#5C1D24]/30 text-xs sm:text-sm font-medium transition-all"
+              className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#D4A059]/15 hover:bg-[#D4A059]/25 text-[#E5AD67] border border-[#D4A059]/40 text-xs sm:text-sm font-medium transition-all"
             >
-              <Compass className="w-3.5 h-3.5 text-[#5C1D24]" />
+              <Compass className="w-3.5 h-3.5 text-[#D4A059]" />
               <span>Index</span>
             </button>
           </div>
@@ -112,3 +112,4 @@ export default function Header({
     </header>
   )
 }
+

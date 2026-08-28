@@ -1,37 +1,42 @@
-# Design System: Cherrie Berry Vineyard
+# Design System: Cherrie Berry Dark Luxury
 
 <!-- impeccable:design-schema 1 -->
 
-## Visual Identity & Tone
+## Visual Identity & Theme
 
-- **Theme**: Deep Burgundy & Aged Linen (Cherrie Berry Vineyard)
-- **Vibe**: Sophisticated, warm, farm-to-table culinary elegance inspired by Coonoor's high-altitude tea plantations and artisanal bistros.
-- **Personality**: Refined, clear, characterful, and atmospheric.
+The Cherrie Berry Coonoor digital menu uses a high-contrast **Atmospheric Dark Luxury** theme designed for ambient hill-station dining environments. Deep obsidian and slate-charcoal background surfaces are accented by warm metallic gold, amber glow highlights, and editorial serif typography.
 
-## Palette
+## Color Palette
 
-- `--color-linen-bg` (`#F6F4F0`): Warm aged linen neutral background.
-- `--color-linen-light` (`#FAF8F5`): Subtly lifted card/modal background.
-- `--color-card-bg` (`#FFFFFF`): Crisp white menu surface card background.
-- `--color-burgundy` (`#5C1D24`): Primary brand color (Deep Cherrie Berry Burgundy).
-- `--color-burgundy-dark` (`#421217`): Deep active states and scrollbar thumb hover.
-- `--color-bronze` (`#B88B4A`): Secondary luxury accent (Antique Bronze).
-- `--color-text-main` (`#281B1D`): Primary body text (Deep Berry Charcoal).
-- `--color-text-muted` (`#6C5D60`): Muted secondary text and descriptions.
-- `--color-price` (`#5C1D24`): Highlighted dish price color.
-- `--color-footer-bg` (`#231517`): Midnight mahogany footer background.
+### Base Canvas & Surfaces
+- **Background Main**: `#0B0B0E` (Deep Obsidian / Charcoal)
+- **Background Header / Sticky Bar**: `#0E0D12` (95% opacity with backdrop blur)
+- **Frame Card Container**: `#131217` to `#100E15` (Linear gradient dark glass)
+- **Card Hover / Elevated Surface**: `#1A1822` / `#1D1A25`
 
-## Typography
+### Accent & Metallic Tokens
+- **Gold Accent (Primary)**: `#D4A059` (Warm metallic gold)
+- **Gold Glow (Highlights)**: `#E5AD67` (Warm amber glow)
+- **Gold Dark (Muted)**: `#A8783B`
+- **Gold Border**: `rgba(212, 160, 89, 0.22)` (Ultra-fine metallic border)
 
-- **Headings & Display**: `Syne` (Bold characterful modern typography) & `Cinzel` (Classic serif display for badges).
-- **Body & Subtitles**: `Plus Jakarta Sans` (Clean, geometric, highly legible sans-serif).
-- **Prices & Numbers**: `Plus Jakarta Sans` with semi-bold font weight.
+### Typography Colors
+- **Text Title**: `#F7F3EC` (Warm off-white display serif)
+- **Text Main Body**: `#DDD6CE` (Readable soft warm taupe)
+- **Text Muted**: `#9E9388` (Muted silver-taupe)
+- **Price Tag**: `#E5AD67` (Gleaming gold prices)
 
-## Components & Layout Patterns
+## Typography System
 
-- **Header**: Arch-inspired centered brand badge, section pills (`Full Menu`, `Food`, `Beverages`), search trigger, and index drawer trigger.
-- **Sticky Navigation**: Floating category bar with active burgundy pill indicators and item counters.
-- **Menu Frame**: Card containers with subtle border (`#E5DFD7`) and radial grain texture (`bg-subtle-grain`).
-- **Menu Item**: Two-column responsive layout with dotted leader lines (`.dotted-leader`) connecting item names with price tags.
-- **Search Modal**: Instant keyboard-navigable (`/` or `Cmd+K`) item search with jump-to-section interaction.
-- **Category Drawer**: Slide-out directory indexing all 19 menu sections.
+- **Headings & Titles (`font-serif`)**: `'Playfair Display', Georgia, serif`
+- **Display & Badge Captions (`font-display`)**: `'Cinzel', serif`
+- **Body & Controls (`font-sans`)**: `'Outfit', system-ui, sans-serif`
+- **Price Tags & Numbers (`font-mono`)**: `'JetBrains Mono', monospace`
+
+## Key UI Components
+
+1. **Header Arch Badge**: Elegant centered brand typography with gold accent lines and established year emblem.
+2. **Category Switcher & Nav**: Floating dark glass pills with active gold gradient fill (`from-[#D4A059] to-[#C28C47]`) and glowing indicators.
+3. **Menu Section Cards (`.menu-frame`)**: Dark glassmorphic container with 1px fine gold border and subtle radial background grain (`.bg-subtle-grain`).
+4. **Dotted Leader (`.dotted-leader`)**: Gold dotted connector linking item name to price tag.
+5. **Search & Quick-Jump Drawer**: Full-height dark glass drawer with category breakdown and keyboard shortcut (`/`, `Ctrl+K`) search modal.

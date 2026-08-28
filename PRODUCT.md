@@ -6,47 +6,36 @@
 
 web
 
-## Stack
-
-React 19 + Vite + Tailwind CSS v4 + GSAP
-
 ## Users
 
-Diners, restaurant visitors, and mobile guests browsing Cherrie Berry Coonoor's restaurant & beverage menu on their mobile devices or desktop.
+Dine-in guests, cafe visitors, and online patrons browsing the digital menu for Cherrie Berry Coonoor on mobile devices and desktop screens.
 
 ## Product Purpose
 
-An interactive digital menu for Cherrie Berry Coonoor, replacing static PDFs with a fast, searchable, and responsive menu experience for food and beverages.
+Deliver a stunning, ultra-responsive, atmospheric digital menu experience for Cherrie Berry Coonoor, featuring instant category filtering, real-time live search, and intuitive drawer navigation.
 
 ## Positioning
 
-An elegant, farm-to-table culinary showcase in Coonoor with real-time dish search, category quick-jumping, and detailed pricing/descriptions.
+A modern, high-end hill-station culinary menu interface that replaces static paper/PDF menus with a dynamic, dark luxury digital experience.
 
 ## Operating Context
 
-Used by restaurant patrons at table-side via QR codes or mobile web, as well as prospective guests browsing the menu before visiting.
+Guests at restaurant tables using personal mobile devices or browsers to explore appetizers, mains, beverages, desserts, and house specials in ambient dining environments.
 
 ## Capabilities and Constraints
 
-- Interactive section switching (Food, Beverages, All).
-- Sticky category navigation & slide-out category drawer.
-- Instant modal search with keyboard shortcuts (`/` or `Cmd+K`).
-- Highlighting item target from search.
-- Price and dish detail display sourced from `src/data/menuData.js`.
+- React 19 + Vite + Tailwind CSS v4 + GSAP animations.
+- Complete food and beverage dataset with category breakdown, pricing, descriptions, and dietary indicators.
+- Keyboard shortcuts (`/`, `Ctrl+K`) for live search, scroll-spy category navigation, and quick-jump drawer.
 
 ## Brand Commitments
 
-- Name: Cherrie Berry (Coonoor)
-- PDF Reference: `CherrieBerry restaurant-menu_beverages.pdf`
-- User Constraint: Redesign color palette and typography style (user reported existing parchment/brown palette is not nice).
-
-## Evidence on Hand
-
-- Extracted images in `public/assets/` (`extracted_p1_img1.png`, `extracted_p1_img2.png`, etc.)
-- Full menu dataset in `src/data/menuData.js`
+- Name: Cherrie Berry Coonoor
+- Tagline: Farm to Table Dining & Artisanal Beverages
+- Visual direction constraint (requested by user): Deep dark luxury atmosphere, sophisticated typography, vibrant warm gold/amber accents, replacing previous light parchment palette.
 
 ## Product Principles
 
-1. **Effortless Readability & Scanning**: Guests must find dishes, descriptions, and prices instantly.
-2. **Atmospheric Culinary Craft**: The UI must evoke premium, modern hospitality appropriate for a Coonoor farm-to-table destination.
-3. **Fluid Interactive Delight**: Smooth micro-animations and instantaneous category jumping without layout jumps.
+1. **Atmospheric Dark Luxury**: Deep rich obsidian and charcoal background canvas paired with glowing warm gold/copper accents.
+2. **Superior Typographic Hierarchy**: Editorial serif headings combined with ultra-clean modern sans body text for effortless readability in low-light environments.
+3. **Instant Interactive Fluidity**: Micro-animations, smooth category switching, and real-time search with zero friction.

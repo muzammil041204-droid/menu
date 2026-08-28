@@ -21,7 +21,7 @@ export default function CategoryNav({
   }, [activeCategory])
 
   return (
-    <div className="sticky top-0 z-30 w-full bg-[#F6F4F0]/95 backdrop-blur-md border-b border-[#E5DFD7] shadow-2xs py-2.5 transition-all">
+    <div className="sticky top-0 z-30 w-full bg-[#0E0D12]/95 backdrop-blur-xl border-b border-[#252130] shadow-lg shadow-black/40 py-2.5 transition-all">
       <div className="max-w-6xl mx-auto px-4 relative">
         {/* Horizontal Scrolling Pill List */}
         <div 
@@ -37,16 +37,16 @@ export default function CategoryNav({
                 onClick={() => onSelectCategory(cat.id)}
                 className={`flex-shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-200 flex items-center gap-1.5 border ${
                   isActive
-                    ? 'bg-[#5C1D24] text-white border-[#5C1D24] shadow-xs scale-102 font-semibold'
-                    : 'bg-white text-[#6C5D60] border-[#E5DFD7] hover:border-[#5C1D24] hover:text-[#281B1D]'
+                    ? 'bg-gradient-to-r from-[#D4A059] to-[#C58E49] text-[#0B0B0E] border-[#E5AD67] font-semibold shadow-md shadow-[#D4A059]/25 scale-102'
+                    : 'bg-[#15131B] text-[#9E9388] border-[#252130] hover:border-[#D4A059]/40 hover:text-[#F7F3EC]'
                 }`}
               >
                 <span>{cat.name}</span>
                 <span 
                   className={`text-[10px] px-1.5 py-0.2 rounded-full font-mono ${
                     isActive 
-                      ? 'bg-[#B88B4A] text-white font-bold' 
-                      : 'bg-[#ECE6DE] text-[#6C5D60]'
+                      ? 'bg-[#0B0B0E]/30 text-[#0B0B0E]' 
+                      : 'bg-[#221E2C] text-[#8C8176]'
                   }`}
                 >
                   {cat.items.length}
@@ -59,3 +59,4 @@ export default function CategoryNav({
     </div>
   )
 }
+
