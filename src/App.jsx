@@ -121,7 +121,7 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#FEEDDE] text-[#342217] selection:bg-[#BA8A53]/25 selection:text-[#2D1C12]">
+    <div className="min-h-screen flex flex-col bg-[#F6F4F0] text-[#281B1D] selection:bg-[#5C1D24]/20 selection:text-[#5C1D24]">
       {/* Top Header */}
       <Header
         activeSection={activeSection}

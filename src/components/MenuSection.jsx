@@ -10,17 +10,17 @@ export default function MenuSection({ category, highlightedItemId }) {
     >
       <div className="menu-frame rounded-2xl p-4 sm:p-7 md:p-8 transition-shadow">
         {/* Category Header */}
-        <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 pb-3 mb-5 border-b-2 border-[#BA8A53]/30">
+        <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 pb-3 mb-5 border-b-2 border-[#5C1D24]/20">
           <div className="flex items-center gap-3">
-            <h2 className="text-2xl sm:text-3xl font-serif font-bold text-[#2D1C12] tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-serif font-extrabold text-[#281B1D] tracking-tight">
               {category.name}
             </h2>
-            <span className="text-xs font-mono text-[#8C6B4E] bg-[#F7EFE6] px-2.5 py-0.5 rounded-full border border-[#DFC8B2]">
+            <span className="text-xs font-mono text-[#5C1D24] bg-[#F7F2EC] px-2.5 py-0.5 rounded-full border border-[#E5DFD7] font-semibold">
               {category.items.length} {category.items.length === 1 ? 'item' : 'items'}
             </span>
           </div>
 
-          <div className="text-[11px] uppercase tracking-widest text-[#9C734B] font-display">
+          <div className="text-[11px] uppercase tracking-widest text-[#B88B4A] font-display font-semibold">
             Original Menu • Page {category.page}
           </div>
         </div>

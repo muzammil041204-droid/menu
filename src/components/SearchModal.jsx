@@ -58,29 +58,29 @@ export default function SearchModal({
       {/* Click outside to close */}
       <div className="fixed inset-0" onClick={onClose}></div>
 
-      <div className="relative w-full max-w-2xl bg-[#FFFDF9] rounded-2xl shadow-2xl border border-[#D8C2AA] overflow-hidden z-10 flex flex-col max-h-[85vh]">
+      <div className="relative w-full max-w-2xl bg-white rounded-2xl shadow-2xl border border-[#E5DFD7] overflow-hidden z-10 flex flex-col max-h-[85vh]">
         {/* Search Input Bar */}
-        <div className="flex items-center gap-3 px-4 py-3.5 border-b border-[#D8C2AA] bg-[#FEEDDE]/80">
-          <Search className="w-5 h-5 text-[#BA8A53] flex-shrink-0" />
+        <div className="flex items-center gap-3 px-4 py-3.5 border-b border-[#E5DFD7] bg-[#F6F4F0]">
+          <Search className="w-5 h-5 text-[#5C1D24] flex-shrink-0" />
           <input
             ref={inputRef}
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search all 173 menu items, ingredients..."
-            className="w-full bg-transparent text-[#2D1C12] placeholder-[#8A7A6E] text-base sm:text-lg focus:outline-hidden font-sans"
+            className="w-full bg-transparent text-[#281B1D] placeholder-[#6C5D60] text-base sm:text-lg focus:outline-hidden font-sans"
           />
           {query && (
             <button 
               onClick={() => setQuery('')}
-              className="p-1 rounded-full text-[#8A7A6E] hover:text-[#2D1C12] hover:bg-black/5"
+              className="p-1 rounded-full text-[#6C5D60] hover:text-[#281B1D] hover:bg-black/5"
             >
               <X className="w-4 h-4" />
             </button>
           )}
           <button 
             onClick={onClose}
-            className="text-xs px-2.5 py-1 rounded-lg bg-[#EADCCF] text-[#4A3222] font-mono hover:bg-[#DFCDBB]"
+            className="text-xs px-2.5 py-1 rounded-lg bg-[#ECE6DE] text-[#281B1D] font-mono hover:bg-[#E5DFD7]"
           >
             ESC
           </button>
@@ -89,8 +89,8 @@ export default function SearchModal({
         {/* Quick Suggestion Chips when empty */}
         {cleanQuery === '' && (
           <div className="p-5 sm:p-6">
-            <div className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#8A6A4C] mb-3 font-display">
-              <Sparkles className="w-3.5 h-3.5 text-[#BA8A53]" />
+            <div className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#B88B4A] mb-3 font-display">
+              <Sparkles className="w-3.5 h-3.5 text-[#5C1D24]" />
               <span>Popular Categories & Ingredients</span>
             </div>
             <div className="flex flex-wrap gap-2">
@@ -98,7 +98,7 @@ export default function SearchModal({
                 <button
                   key={term}
                   onClick={() => setQuery(term)}
-                  className="px-3 py-1.5 text-xs rounded-full bg-[#FEEDDE] hover:bg-[#BA8A53] hover:text-white text-[#4A3222] border border-[#D8C2AA] transition-colors"
+                  className="px-3 py-1.5 text-xs rounded-full bg-[#F6F4F0] hover:bg-[#5C1D24] hover:text-white text-[#281B1D] border border-[#E5DFD7] transition-colors"
                 >
                   {term}
                 </button>
@@ -109,7 +109,7 @@ export default function SearchModal({
 
         {/* Search Results List */}
         {cleanQuery !== '' && (
-          <div className="flex-1 overflow-y-auto p-3 sm:p-4 divide-y divide-[#EADCCF]/60">
+          <div className="flex-1 overflow-y-auto p-3 sm:p-4 divide-y divide-[#E5DFD7]/60">
             {results.length > 0 ? (
               results.map((item) => (
                 <button
@@ -118,36 +118,36 @@ export default function SearchModal({
                     onSelectItem(item.categoryId, item.id)
                     onClose()
                   }}
-                  className="w-full text-left p-3 rounded-xl hover:bg-[#F9F0E4] transition-colors flex items-start justify-between gap-3 group"
+                  className="w-full text-left p-3 rounded-xl hover:bg-[#FAF6F0] transition-colors flex items-start justify-between gap-3 group"
                 >
                   <div className="min-w-0 flex-1">
                     <div className="flex items-center gap-2 mb-1">
-                      <span className="text-[10px] font-mono uppercase px-2 py-0.5 rounded-sm bg-[#EBD8C4] text-[#694424] tracking-wider">
+                      <span className="text-[10px] font-mono uppercase px-2 py-0.5 rounded-sm bg-[#ECE6DE] text-[#5C1D24] font-semibold tracking-wider">
                         {item.categoryName}
                       </span>
                     </div>
-                    <h4 className="font-serif font-bold text-sm sm:text-base text-[#2D1C12] group-hover:text-[#8B5024] leading-snug">
+                    <h4 className="font-serif font-bold text-sm sm:text-base text-[#281B1D] group-hover:text-[#5C1D24] leading-snug">
                       {item.name}
                     </h4>
                     {item.description && (
-                      <p className="text-xs text-[#6B5E55] italic leading-normal mt-0.5">
+                      <p className="text-xs text-[#6C5D60] italic leading-normal mt-0.5">
                         ({item.description})
                       </p>
                     )}
                   </div>
 
                   <div className="flex flex-col items-end gap-1 flex-shrink-0 pt-1">
-                    <span className="font-price font-semibold text-xs sm:text-sm text-[#9E5E28] whitespace-nowrap bg-[#FBF1E6] px-2 py-0.5 rounded-md border border-[#E8D4C0]">
+                    <span className="font-price font-semibold text-xs sm:text-sm text-[#5C1D24] whitespace-nowrap bg-[#F7F2EC] px-2 py-0.5 rounded-md border border-[#E5DFD7]">
                       {item.price}
                     </span>
-                    <span className="text-[10px] text-[#BA8A53] opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-0.5">
+                    <span className="text-[10px] text-[#5C1D24] opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-0.5">
                       Jump <ArrowRight className="w-3 h-3" />
                     </span>
                   </div>
                 </button>
               ))
             ) : (
-              <div className="py-12 text-center text-[#8A7A6E]">
+              <div className="py-12 text-center text-[#6C5D60]">
                 <p className="text-base font-serif">No items found for "{query}"</p>
                 <p className="text-xs mt-1">Try checking your spelling or searching for items like pizza, pasta, salad, or chai.</p>
               </div>
@@ -156,9 +156,9 @@ export default function SearchModal({
         )}
 
         {/* Footer info */}
-        <div className="px-4 py-2.5 bg-[#FEEDDE]/80 border-t border-[#D8C2AA] flex items-center justify-between text-[11px] text-[#7A695D]">
+        <div className="px-4 py-2.5 bg-[#F6F4F0] border-t border-[#E5DFD7] flex items-center justify-between text-[11px] text-[#6C5D60]">
           <span>{results.length > 0 ? `${results.length} item${results.length === 1 ? '' : 's'} found` : `${allItems.length} total items in menu`}</span>
-          <span className="flex items-center gap-1 font-medium text-[#8A5F35]">
+          <span className="flex items-center gap-1 font-medium text-[#5C1D24]">
             <CornerDownLeft className="w-3 h-3" /> Tap to jump to section
           </span>
         </div>
